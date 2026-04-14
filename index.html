@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TGD WEB Design｜採用支援・アウトソーシングで企業課題を解決</title>
+  <meta name="description" content="TGD WEB Designは、1週間で100人月の体制構築が可能なアウトソーシング事業や、800社を支援してきた採用支援事業を展開。愛知県豊橋市を拠点に企業課題を解決します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="header__logo">
+        <span class="header__logo-text">TGD WEB Design</span>
+      </a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="has-dropdown">
+            <a href="#service" class="dropdown-trigger">サービス</a>
+            <ul class="header__dropdown">
+              <li><a href="#service-recruiting">採用支援事業</a></li>
+              <li><a href="#service-outsourcing">アウトソーシング事業</a></li>
+              <li><a href="#service-consulting">コンサルティング事業</a></li>
+            </ul>
+          </li>
+          <li><a href="#about">会社概要</a></li>
+          <li><a href="#case">実績・事例</a></li>
+          <li><a href="#contact" class="header__nav-contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- モバイルメニュー -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="メニューを閉じる">✕</button>
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li class="mobile-menu__item--has-sub">
+          <button class="mobile-menu__sub-trigger" aria-expanded="false">サービス<span class="nav-caret"></span></button>
+          <ul class="mobile-menu__sub">
+            <li><a href="#service-recruiting">採用支援事業</a></li>
+            <li><a href="#service-outsourcing">アウトソーシング事業</a></li>
+            <li><a href="#service-consulting">コンサルティング事業</a></li>
+          </ul>
+        </li>
+        <li><a href="#about">会社概要</a></li>
+        <li><a href="#case">実績・事例</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+      <canvas class="hero__canvas" id="heroCanvas"></canvas>
+      <div class="hero__scroll">SCROLL</div>
+
+      <div class="hero__inner">
+        <div class="hero__vertical">
+          <p class="hero__vertical-text">
+            あなたが欲しい<br>
+            新しいチームが<br>
+            立ち上がる。
+          </p>
+        </div>
+        <div class="hero__content">
+          <p class="hero__en">No Starting-up point</p>
+
+          <div class="hero__lead">
+            <p>プロジェクトが変わるお 組織を変える。</p>
+            <p>アウトソーシングの新しい形。</p>
+          </div>
+          <p class="hero__text">
+            TGD WEB Designは、採用支援・アウトソーシングを通じて<br>
+            企業の課題をスピーディーに解決します。<br>
+            800社以上の支援実績と、最短1週間での体制構築が強みです。
+          </p>
+          <div class="hero__buttons">
+            <a href="#contact" class="btn btn--primary">お問い合わせ</a>
+            <a href="#service" class="btn btn--outline">サービスを見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section class="about-top">
+      <div class="about-top__inner">
+        <h2 class="about-top__title">
+          プロジェクトが変われば<br>
+          編成も変わる。<br>
+          アウトソーシングの新しい形
+        </h2>
+        <p class="about-top__lead">
+          仕事は指示待ち、納品して終わり。<br>
+          プロジェクトの成果は発注企業任せ。<br>
+          そんな従来のアウトソーシングではなく、<br>
+          目的達成のため、<br>
+          何をすべきかを一緒に考える、提案する。<br>
+          やることが変われば、チームの編成も変える。<br>
+          自律・提案型のアウトソーシングで<br>
+          業務ではなく、あなたのプロジェクトの成果にコミットします。
+        </p>
+      </div>
+      <!-- Why TGD 2カラム -->
+      <div class="about-top__why">
+        <div class="about-top__why-text">
+          <p class="about-top__why-label">why TGD WEB Design</p>
+          <p class="about-top__why-body">
+            私たちはクラウドソーシング活用の第一人者です。<br>
+            「クラウドの力を使えば、どんなスキルも、人数も、瞬時に採用して新しいチームをつくれる」 そんな強みを最大限に活かせる、敏腕ディレクターが集結しました。 業界を問わず様々なプロジェクトをクラウドソーシングで解決してきたクラウドワークス出身のディレクターが、「クラウドソーシングはスキルが低い」「品質が悪い」 そんなイメージを払拭する設計力で、最適化されたチームを立ち上げます。
+          </p>
+        </div>
+        <div class="about-top__why-slide">
+          <div class="slide-item is-active">
+            <img src="Assets/img/why-01.jpg" alt="TGD WEB Design イメージ1">
+          </div>
+          <div class="slide-item">
+            <img src="Assets/img/why-02.jpg" alt="TGD WEB Design イメージ2">
+          </div>
+          <div class="slide-item">
+            <img src="Assets/img/why-03.jpg" alt="TGD WEB Design イメージ3">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- サービスタイトル（背景の外） -->
+    <div class="service-heading" id="service">
+      <span class="section-label">SERVICE</span>
+      <h2 class="section-title">サービス</h2>
+    </div>
+
+    <!-- サービスセクション -->
+    <section class="service">
+      <div class="service__layout">
+      <div class="service__side"></div>
+      <div class="container">
+
+        <!-- 採用支援事業 -->
+        <div class="service-card" id="service-recruiting">
+          <div class="service-card__head">
+            <div class="service-card__header-row">
+              <span class="service-card__label">SERVICE 01</span>
+              <h3 class="service-card__title">採用支援事業</h3>
+            </div>
+            <p class="service-card__desc">製造・金融設計・サービス各業界の実績企業　採用800社以上</p>
+            <p class="service-card__lead">リクルート・クラウドワークス出身のディレクターが貴社の採用を成功させます。</p>
+          </div>
+          <div class="service-card__illust-bg">
+            <div class="service-card__illust">
+              <img src="Assets/img/illust-recruiting.png" alt="採用支援イラスト">
+            </div>
+          </div>
+          <div class="service-card__features">
+            <div class="service-card__feature">
+              <h4>採用戦略の立案</h4>
+              <p>企業の目標・課題に合わせた採用計画を策定します。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>求人票作成・媒体選定</h4>
+              <p>効果的な求人票の作成と最適な媒体への掲載をサポートします。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>候補者スクリーニング</h4>
+              <p>条件に合った候補者の選定・一次審査を代行します。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- アウトソーシング事業 -->
+        <div class="service-card service-card--alt" id="service-outsourcing">
+          <div class="service-card__head">
+            <div class="service-card__header-row">
+              <span class="service-card__label">SERVICE 02</span>
+              <h3 class="service-card__title">アウトソーシング事業</h3>
+            </div>
+            <p class="service-card__desc">ベンチャー企業のプロジェクトリーダーが　組織100名以上</p>
+            <p class="service-card__lead">100人月の体制を2週間で立ち上げた実績。お客様のビジネス機会を逃しません。</p>
+          </div>
+          <div class="service-card__illust-bg">
+            <div class="service-card__illust">
+              <img src="Assets/img/illust-outsourcing.png" alt="アウトソーシングイラスト">
+            </div>
+          </div>
+          <div class="service-card__features">
+            <div class="service-card__feature">
+              <h4>業務プロセス設計</h4>
+              <p>現状分析から最適な業務フローを設計・提案します。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>人材アサイン</h4>
+              <p>業務内容に最適なメンバーを迅速にアサインします。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>品質管理・KPI管理</h4>
+              <p>定期レポートと品質モニタリングで成果を可視化します。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- コンサルティング事業 -->
+        <div class="service-card" id="service-consulting">
+          <div class="service-card__head">
+            <div class="service-card__header-row">
+              <span class="service-card__label">SERVICE 03</span>
+              <h3 class="service-card__title">コンサルティング事業</h3>
+            </div>
+            <p class="service-card__desc">組織・採用プロセスの刷新支援</p>
+            <p class="service-card__lead">組織と業務を、仕組みで変える。</p>
+          </div>
+          <div class="service-card__illust-bg">
+            <div class="service-card__illust">
+              <img src="Assets/img/illust-consulting.png" alt="コンサルティングイラスト">
+            </div>
+          </div>
+          <div class="service-card__features">
+            <div class="service-card__feature">
+              <h4>組織診断・課題抽出</h4>
+              <p>現状の組織・業務フローを分析し、改善ポイントを明確化します。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>採用プロセス改善</h4>
+              <p>採用フローの見直しから定着率向上まで一貫してサポートします。</p>
+            </div>
+            <div class="service-card__feature">
+              <h4>研修・育成プログラム設計</h4>
+              <p>組織の成長に合わせた人材育成の仕組みを構築します。</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      </div>
+    </section>
+
+    <!-- 実績・事例タイトル（背景の外） -->
+    <div class="section-heading" id="case">
+      <span class="section-label">CASE STUDY</span>
+      <h2 class="section-title">実績・事例</h2>
+    </div>
+
+    <!-- 実績・事例 -->
+    <section class="case">
+      <div class="container">
+        <div class="case__carousel-wrap">
+          <!-- スライダー本体（overflow:hidden はここ） -->
+          <div class="case__slider">
+            <div class="case__carousel">
+              <div class="case__track" id="caseTrack">
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例01">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">採用支援</span>
+                    <h3 class="case__title">IT企業の採用コスト50%削減を実現</h3>
+                    <p class="case__text">採用業務を全面的にアウトソースし、コスト削減と採用精度の向上を同時に達成しました。</p>
+                  </div>
+                </article>
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例02">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">アウトソーシング</span>
+                    <h3 class="case__title">1週間で50名体制を構築、繁忙期を乗り越え</h3>
+                    <p class="case__text">急激な業務増加に対応するため、短期間で大規模な体制を構築し、品質を維持しながら乗り越えました。</p>
+                  </div>
+                </article>
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例03">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">コンサルティング</span>
+                    <h3 class="case__title">スタートアップの採用体制ゼロから構築</h3>
+                    <p class="case__text">採用戦略の立案から実行まで、採用ノウハウがない状態から半年で10名採用を実現しました。</p>
+                  </div>
+                </article>
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例04">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">採用支援</span>
+                    <h3 class="case__title">製造業の中途採用を内製化、コスト40%削減</h3>
+                    <p class="case__text">外部エージェント依存から脱却し採用ノウハウを社内に蓄積。採用精度を高めながらコストを前年比40%削減しました。</p>
+                  </div>
+                </article>
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例05">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">アウトソーシング</span>
+                    <h3 class="case__title">EC繁忙期に処理チームを3倍規模へ迅速拡張</h3>
+                    <p class="case__text">年末商戦に向けて2週間で大規模チームを組成。品質基準を維持したまま出荷処理量を3倍にスケールアップしました。</p>
+                  </div>
+                </article>
+
+                <article class="case__item">
+                  <div class="case__image-wrap">
+                    <img src="Assets/img/case-0\1.png" alt="事例06">
+                  </div>
+                  <div class="case__body">
+                    <span class="case__tag">コンサルティング</span>
+                    <h3 class="case__title">入社3か月以内の離職率を30%改善</h3>
+                    <p class="case__text">入社後フォロー体制と育成プログラムを再設計。組織に合った定着の仕組みを整備し、早期離職の大幅な削減を実現しました。</p>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+            <button class="case__btn case__btn--prev" id="casePrev" aria-label="前へ">&#8249;</button>
+            <button class="case__btn case__btn--next" id="caseNext" aria-label="次へ">&#8250;</button>
+          </div>
+          <div class="case__dots" id="caseDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 会社概要タイトル（背景の外） -->
+    <div class="section-heading" id="about">
+      <span class="section-label">ABOUT US</span>
+      <h2 class="section-title">会社概要</h2>
+    </div>
+
+    <!-- 会社概要 -->
+    <section class="about">
+      <div class="container">
+        <div class="about__content">
+          <div class="about__image-wrap">
+            <img src="Assets/img/about-office.jpg" alt="オフィス">
+          </div>
+          <div class="about__table-wrap">
+            <table class="about__table">
+              <tr>
+                <th>会社名</th>
+                <td>TGD WEB Design</td>
+              </tr>
+              <tr>
+                <th>所在地</th>
+                <td>〒441-8083　愛知県豊橋市東脇４丁目8-16</td>
+              </tr>
+              <tr>
+                <th>電話番号</th>
+                <td>0532-32-5533</td>
+              </tr>
+              <tr>
+                <th>事業内容</th>
+                <td>採用支援事業、アウトソーシング事業、コンサルティング事業</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- コンタクトマーキー -->
+    <div class="marquee-wrap">
+      <div class="marquee">
+        <span>We build the team you need, with the talent you want.</span>
+        <span>We build the team you need, with the talent you want.</span>
+        <span>We build the team you need, with the talent you want.</span>
+        <span>We build the team you need, with the talent you want.</span>
+      </div>
+    </div>
+
+    <!-- お問い合わせ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header section-header--dark">
+          <span class="section-label">CONTACT</span>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="section-desc">
+            サービスに関するご質問・ご相談は<br>
+            お気軽にお問い合わせください。
+          </p>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label for="company">会社名 <span class="required">必須</span></label>
+            <input type="text" id="company" name="company" placeholder="株式会社〇〇" required>
+          </div>
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス <span class="required">必須</span></label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+          </div>
+          <div class="form-group">
+            <label for="service">ご関心のサービス</label>
+            <select id="service" name="service">
+              <option value="">選択してください</option>
+              <option value="recruiting">採用支援事業</option>
+              <option value="outsourcing">アウトソーシング事業</option>
+              <option value="consulting">コンサルティング事業</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="ご質問・ご相談内容をご記入ください" required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn--white btn--large">送信する</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <span class="footer__logo-text">TGD WEB Design</span>
+        </div>
+        <div class="footer__info">
+          <p>〒441-8083　愛知県豊橋市東脇４丁目8-16</p>
+          <p>TEL: 0532-32-5533</p>
+        </div>
+        <nav class="footer__nav">
+          <ul>
+            <li><a href="#service">サービス</a></li>
+            <li><a href="#about">会社概要</a></li>
+            <li><a href="#case">実績・事例</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <a href="#" class="footer__privacy">プライバシーポリシー</a>
+        <p class="footer__copy">&copy; 2024 TGD WEB Design. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- サービスエリア固定縦書きコピー -->
+  <div class="side-fixed" id="sideCopy">
+    <p class="side-fixed__copy">社内では動かせない<br>プロジェクトを動かす。</p>
+  </div>
+
+  <script src="Assets/js/main.js"></script>
+</body>
+</html>
